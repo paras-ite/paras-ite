@@ -7,4 +7,11 @@
 
 </p>
 
+<details>
+  <summary>Click to expand</summary>
+
+  Here is the hidden text! Make sure to leave a blank line after the closing `</summary>` tag so that Markdown formatting (like lists, code blocks, or bold text) renders properly inside.
+
+</details>
+
 

@@ -8,10 +8,8 @@
 </p>
 
 <details>
-  <summary>info</summary>
-  kai 
-  he / it / they / pup
-  18 . -15 and minors in general iwec
+  <summary>U⁠^⁠ｪ⁠^⁠U</summary>
+
   
 
 

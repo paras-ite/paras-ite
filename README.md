@@ -8,9 +8,12 @@
 </p>
 
 <details>
-  <summary>byi</summary>
+  <summary>info</summary>
+  kai 
+  he / it / they / pup
+  18 . -15 and minors in general iwec
+  
 
-  I am 18 so minors iwec , and I usually won't int first I'm sure ur nice but im soso shy ><
 
 </details>
 

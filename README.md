@@ -8,9 +8,9 @@
 </p>
 
 <details>
-  <summary>Click to expand</summary>
+  <summary>byi</summary>
 
-  Here is the hidden text! Make sure to leave a blank line after the closing `</summary>` tag so that Markdown formatting (like lists, code blocks, or bold text) renders properly inside.
+  I am 18 so minors iwec , and I usually won't int first I'm sure ur nice but im soso shy ><
 
 </details>
 
